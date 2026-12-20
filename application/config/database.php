@@ -12,8 +12,8 @@ $query_builder = TRUE;
 
 $ipaddress = '192.168.0.7' ;
 $portaddress = '3306' ;
-$usernya = "adminmsa" ;
-$passnya = "AdminMsa@4400865" ;
+$usernya = "456yed" ;
+$passnya = "4556dggdg" ;
 
 
 $db['default'] = array(
